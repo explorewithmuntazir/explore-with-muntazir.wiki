@@ -64,3 +64,7 @@ His philosophy is simple:
 **The world is full of places waiting to be discovered, stories waiting to be told and experiences waiting to be lived.**
 
 Through Explore With Muntazir, he wants to turn that curiosity into a lifelong journey.
+<img width="1080" height="1080" alt="818062473_17983724484109177_6842997384950496628_n" src="https://github.com/user-attachments/assets/e1404db5-967b-49a9-870f-7318509a16ea" />
+<img width="176" height="176" alt="channels4_profile (5)" src="https://github.com/user-attachments/assets/c8ea30da-1f05-4199-b6d7-c591e48b2e08" />
+<img width="941" height="1672" alt="Alpine Explorer at Golden Hour" src="https://github.com/user-attachments/assets/e51652d8-fbf3-4939-a542-691c0b48c08d" />
+
